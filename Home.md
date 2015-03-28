@@ -1,0 +1,2 @@
+my[D]ictionary is application that combines online dictionry (Yandex.dictionary of Vladimir Dal') and mobile word datebase with usufull tag options.
+![Search form of app](http://vk.com/doc13052197_377605741)  ![Local database](http://vk.com/doc13052197_377605762)  ![Editing word](http://vk.com/doc13052197_377605776)
